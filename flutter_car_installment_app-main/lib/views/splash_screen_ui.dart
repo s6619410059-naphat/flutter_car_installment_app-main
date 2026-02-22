@@ -30,7 +30,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Image.asset(
-              'assets/images/car.png',
+              'assets/images/white-car.jpg',
               width: MediaQuery.of(context).size.width * 0.50,
               height: MediaQuery.of(context).size.width * 0.50,
               fit: BoxFit.cover,
@@ -58,7 +58,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
               height: 20.0,
             ),
             Text(
-              'Created by Sakunna \n Version 1.0.0',
+              'Created by naphat \n Version 1.0.0',
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 15,

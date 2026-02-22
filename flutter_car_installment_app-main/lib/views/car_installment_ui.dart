@@ -61,7 +61,7 @@ class _CarInstallmentUiState extends State<CarInstallmentUi> {
                     ClipRRect(
                       borderRadius: BorderRadius.circular(8),
                       child: Image.asset(
-                        'assets/images/cars.jpeg',
+                        'assets/images/white-car.jpg',
                         width: 200,
                         height: 120,
                         fit: BoxFit.cover,
